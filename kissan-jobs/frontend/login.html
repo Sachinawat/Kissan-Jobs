@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Kissan Jobs</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="auth-container">
+            <div class="auth-header">
+                <h1 data-translate="login">Login</h1>
+                <p data-translate="login_subtitle">Enter your phone number to continue</p>
+            </div>
+            
+            <form id="loginForm" class="auth-form">
+                <div class="form-group">
+                    <label for="phone" data-translate="phone_number">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="+91 9876543210">
+                </div>
+                
+                <button type="submit" class="btn btn-primary" data-translate="send_otp">Send OTP</button>
+            </form>
+            
+            <!-- OTP Verification -->
+            <div id="otpSection" class="otp-section" style="display: none;">
+                <div class="form-group">
+                    <label for="otp" data-translate="enter_otp">Enter OTP</label>
+                    <input type="text" id="otp" name="otp" maxlength="6" placeholder="123456">
+                </div>
+                <button onclick="verifyOTP()" class="btn btn-primary" data-translate="verify_otp">Verify OTP</button>
+            </div>
+            
+            <div class="auth-footer">
+                <p data-translate="dont_have_account">Don't have an account?</p>
+                <a href="register.html" data-translate="register_here">Register here</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/translations.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>

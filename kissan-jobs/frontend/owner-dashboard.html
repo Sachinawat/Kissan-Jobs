@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Owner Dashboard - Kissan Jobs</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="dashboard-header">
+            <div class="header-content">
+                <h1 data-translate="owner_dashboard">Owner Dashboard</h1>
+                <div class="header-actions">
+                    <button class="btn btn-primary" onclick="location.href='post-job.html'" data-translate="post_new_job">Post New Job</button>
+                    <button class="btn btn-secondary" onclick="logout()" data-translate="logout">Logout</button>
+                </div>
+            </div>
+        </header>
+        
+        <!-- Stats Cards -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon">📋</div>
+                <div class="stat-content">
+                    <h3 id="activeJobsCount">0</h3>
+                    <p data-translate="active_jobs">Active Jobs</p>
+                </div>
+            </div>
+            
+            <div class="stat-card">
+                <div class="stat-icon">👥</div>
+                <div class="stat-content">
+                    <h3 id="applicationsCount">0</h3>
+                    <p data-translate="total_applications">Total Applications</p>
+                </div>
+            </div>
+            
+            <div class="stat-card">
+                <div class="stat-icon">✅</div>
+                <div class="stat-content">
+                    <h3 id="hiredWorkersCount">0</h3>
+                    <p data-translate="hired_workers">Hired Workers</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Jobs List -->
+        <div class="jobs-section">
+            <h2 data-translate="your_job_postings">Your Job Postings</h2>
+            <div id="jobsList" class="jobs-grid">
+                <!-- Jobs will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="js/translations.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Worker Dashboard - Kissan Jobs</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="dashboard-header">
+            <div class="header-content">
+                <h1 data-translate="worker_dashboard">Worker Dashboard</h1>
+                <div class="header-actions">
+                    <button class="btn btn-secondary" onclick="logout()" data-translate="logout">Logout</button>
+                </div>
+            </div>
+        </header>
+        
+        <!-- Search Section -->
+        <div class="search-section">
+            <div class="search-filters">
+                <input type="text" id="searchLocation" placeholder="Search by location" data-translate-placeholder="search_location">
+                <select id="workPurpose">
+                    <option value="" data-translate="all_work_types">All Work Types</option>
+                    <option value="harvesting" data-translate="harvesting">Harvesting</option>
+                    <option value="irrigation" data-translate="irrigation">Irrigation</option>
+                    <option value="land_cleaning" data-translate="land_cleaning">Land Cleaning</option>
+                    <option value="grape_cutting" data-translate="grape_cutting">Grape Cutting</option>
+                    <option value="sugarcane_cutting" data-translate="sugarcane_cutting">Sugarcane Cutting</option>
+                </select>
+                <button class="btn btn-primary" onclick="searchJobs()" data-translate="search">Search</button>
+            </div>
+            
+            <button class="btn btn-secondary" onclick="findNearbyJobs()" data-translate="find_nearby_jobs">Find Nearby Jobs</button>
+        </div>
+        
+        <!-- Available Jobs -->
+        <div class="jobs-section">
+            <h2 data-translate="available_jobs">Available Jobs</h2>
+            <div id="availableJobs" class="jobs-grid">
+                <!-- Jobs will be loaded here -->
+            </div>
+        </div>
+        
+        <!-- My Applications -->
+        <div class="applications-section">
+            <h2 data-translate="my_applications">My Applications</h2>
+            <div id="myApplications" class="applications-grid">
+                <!-- Applications will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="js/translations.js"></script>
+    <script src="js/worker-dashboard.js"></script>
+</body>
+</html>

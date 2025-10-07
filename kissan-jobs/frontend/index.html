@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kissan Jobs - Connect Farmers with Workers</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Language Selector -->
+        <div class="language-selector">
+            <select id="languageSelect" class="language-dropdown">
+                <option value="english">English</option>
+                <option value="hindi">हिंदी</option>
+                <option value="kannada">ಕನ್ನಡ</option>
+                <option value="tamil">தமிழ்</option>
+                <option value="telugu">తెలుగు</option>
+                <option value="marathi">मराठी</option>
+                <option value="gujarati">ગુજરાતી</option>
+                <option value="bengali">বাংলা</option>
+                <option value="punjabi">ਪੰਜਾਬੀ</option>
+            </select>
+        </div>
+
+        <!-- Hero Section -->
+        <div class="hero-section">
+            <div class="hero-content">
+                <div class="logo">
+                    <div class="logo-icon">🌾</div>
+                    <h1 class="logo-text" data-translate="app_name">Kissan Jobs</h1>
+                </div>
+                
+                <h2 class="hero-title" data-translate="hero_title">Connect Farmers with Agricultural Workers</h2>
+                <p class="hero-subtitle" data-translate="hero_subtitle">Find work opportunities or hire skilled workers for your farm</p>
+                
+                <div class="user-type-selection">
+                    <div class="user-type-card" onclick="selectUserType('owner')">
+                        <div class="user-type-icon">👨‍🌾</div>
+                        <h3 data-translate="farm_owner">Farm Owner</h3>
+                        <p data-translate="owner_description">Post jobs and hire workers</p>
+                    </div>
+                    
+                    <div class="user-type-card" onclick="selectUserType('worker')">
+                        <div class="user-type-icon">👷‍♂️</div>
+                        <h3 data-translate="agricultural_worker">Agricultural Worker</h3>
+                        <p data-translate="worker_description">Find work opportunities</p>
+                    </div>
+                </div>
+                
+                <div class="auth-buttons">
+                    <button class="btn btn-primary" onclick="showLogin()" data-translate="login">Login</button>
+                    <button class="btn btn-secondary" onclick="showRegister()" data-translate="register">Register</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/translations.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
